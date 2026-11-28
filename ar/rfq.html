@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طلب عرض سعر (RFQ) — GLOBAL TRADE BRIDGE</title>
+  <meta name="description" content="أرسل طلب عرض سعر منظمًا يشمل مواصفات المنتج والكميات وبلد المنشأ والوجهة وشرط التسليم المفضل.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="الصفحة الرئيسية لـ GLOBAL TRADE BRIDGE">
+        <img class="brand-logo" src="../assets/img/logo.svg" alt="">
+        <span class="brand-name">GLOBAL TRADE <span>BRIDGE</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="فتح وإغلاق القائمة">&#9776;</button>
+      <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="how-it-works.html">كيف نعمل</a></li>
+          <li><a href="manufacturers.html">للمصنّعين</a></li>
+          <li><a href="buyers.html">للمشترين</a></li>
+          <li><a href="rfq.html" aria-current="page">طلب عرض سعر</a></li>
+          <li><a href="supply-request.html">طلب توريد</a></li>
+          <li><a href="partnership.html">الشراكات</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+          <li><a class="nav-lang" href="../rfq.html" hreflang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">الرئيسية</a> &rsaquo; طلب عرض سعر</p>
+        <h1>طلب عرض سعر</h1>
+        <p>وثّق متطلبات منتجك ليُبحَث عن المصنّعين المناسبين وتُقارَن عروض الأسعار.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>نموذج طلب عرض السعر</h2>
+          <p>كلما اكتملت التفاصيل، كان البحث ومقارنة العروض أدق. الحقول المميزة بعلامة * مطلوبة.</p>
+        </div>
+        <div class="form-card">
+          <div class="dev-notice"><strong>نسخة تجريبية:</strong> يتحقق هذا النموذج من المدخلات ويحفظها <strong>في هذا المتصفح فقط</strong> (localStorage). لا تُرسَل أي بيانات إلى أي خادم أو خدمة خارجية. الإرسال عبر البريد الإلكتروني يتطلب إعدادًا لاحقًا من مالك المشروع.</div>
+          <form data-gtb-form="rfq" data-wizard novalidate>
+          <ol class="step-progress">
+            <li data-step-nav="0"><span class="step-num">1</span> المنتج والكمية</li>
+            <li data-step-nav="1"><span class="step-num">2</span> المواصفات والتسليم</li>
+            <li data-step-nav="2"><span class="step-num">3</span> بياناتك</li>
+          </ol>
+          <fieldset class="form-step current" data-step="0">
+            <legend class="step-title">المنتج والكمية</legend>
+            <div class="form-grid">
+          <div class="form-field full">
+            <label for="product_name">اسم المنتج <span class="req">*</span></label>
+            <input type="text" id="product_name" name="product_name" data-label="اسم المنتج" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="product_category">فئة المنتج</label>
+            <select id="product_category" name="product_category" data-label="فئة المنتج" ><option value="">— اختر —</option><option value="منتجات التبريد وتكييف الهواء">منتجات التبريد وتكييف الهواء</option><option value="الإلكترونيات الاستهلاكية">الإلكترونيات الاستهلاكية</option><option value="الأجهزة المنزلية">الأجهزة المنزلية</option><option value="مواد البناء">مواد البناء</option><option value="الأغذية والسلع المعبأة">الأغذية والسلع المعبأة</option><option value="المنسوجات والملابس">المنسوجات والملابس</option><option value="المعدات وقطع الغيار الصناعية">المعدات وقطع الغيار الصناعية</option><option value="أخرى">أخرى</option></select>
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="required_quantity">الكمية المطلوبة <span class="req">*</span></label>
+            <div class="qty-stepper"><button type="button" class="qty-btn" data-qty="-1" aria-label="Decrease quantity">&minus;</button><input type="number" id="required_quantity" name="required_quantity" data-label="الكمية المطلوبة" required min="0" inputmode="decimal" data-stepper="1"><button type="button" class="qty-btn" data-qty="1" aria-label="Increase quantity">+</button></div>
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="unit_of_measurement">وحدة القياس <span class="req">*</span></label>
+            <select id="unit_of_measurement" name="unit_of_measurement" data-label="وحدة القياس" required ><option value="">— اختر —</option><option value="قطع">قطع</option><option value="وحدات">وحدات</option><option value="صناديق">صناديق</option><option value="كراتين">كراتين</option><option value="كيلوغرام">كيلوغرام</option><option value="طن متري">طن متري</option><option value="لتر">لتر</option><option value="متر مكعب">متر مكعب</option><option value="حاوية (20 قدم)">حاوية (20 قدم)</option><option value="حاوية (40 قدم)">حاوية (40 قدم)</option><option value="أخرى">أخرى</option></select>
+            
+            <span class="field-error"></span>
+          </div>
+            </div>
+          </fieldset>
+          <fieldset class="form-step" data-step="1" hidden>
+            <legend class="step-title">المواصفات والتسليم</legend>
+            <div class="form-grid">
+          <div class="form-field full">
+            <label for="specifications">المواصفات <span class="req">*</span></label>
+            <textarea id="specifications" name="specifications" data-label="المواصفات" required ></textarea>
+            <span class="hint">الأبعاد، الخامات، المعايير، التغليف، إلخ.</span>
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="hs_code">الرمز الجمركي HS (إن وُجد)</label>
+            <input type="text" id="hs_code" name="hs_code" data-label="الرمز الجمركي HS (إن وُجد)" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="preferred_origin">بلد المنشأ المفضل</label>
+            <input type="text" id="preferred_origin" name="preferred_origin" data-label="بلد المنشأ المفضل" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="destination_country">بلد الوجهة <span class="req">*</span></label>
+            <input type="text" id="destination_country" name="destination_country" data-label="بلد الوجهة" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="destination_port">ميناء الوجهة</label>
+            <input type="text" id="destination_port" name="destination_port" data-label="ميناء الوجهة" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="incoterm">شرط التسليم المفضل (Incoterm) <span class="req">*</span></label>
+            <select id="incoterm" name="incoterm" data-label="شرط التسليم المفضل (Incoterm)" required ><option value="">— اختر —</option><option value="EXW">EXW</option><option value="FCA">FCA</option><option value="FAS">FAS</option><option value="FOB">FOB</option><option value="CFR">CFR</option><option value="CIF">CIF</option><option value="CPT">CPT</option><option value="CIP">CIP</option><option value="DAP">DAP</option><option value="DPU">DPU</option><option value="DDP">DDP</option><option value="غير متأكد — أنصحوني">غير متأكد — أنصحوني</option></select>
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="certifications">الشهادات المطلوبة</label>
+            <input type="text" id="certifications" name="certifications" data-label="الشهادات المطلوبة" >
+            <span class="hint">مثال: CE، RoHS، FDA، ISO</span>
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="delivery_date">تاريخ التسليم المتوقع</label>
+            <input type="date" id="delivery_date" name="delivery_date" data-label="تاريخ التسليم المتوقع" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field full">
+            <label for="attachment">إرفاق ملف</label>
+            <input type="file" id="attachment" name="attachment" data-label="إرفاق ملف" accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png">
+            <span class="hint">اختياري. الحد الأقصى 10 ميجابايت. الأنواع المسموحة: pdf، doc، docx، xls، xlsx، jpg، png. في هذه النسخة التجريبية لا يُرفع الملف — يُسجَّل اسمه وحجمه محليًا فقط.</span>
+            <span class="field-error"></span>
+          </div>
+            </div>
+          </fieldset>
+          <fieldset class="form-step" data-step="2" hidden>
+            <legend class="step-title">بياناتك</legend>
+            <div class="form-grid">
+          <div class="form-field">
+            <label for="contact_name">اسمك <span class="req">*</span></label>
+            <input type="text" id="contact_name" name="contact_name" data-label="اسمك" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">البريد الإلكتروني للعمل <span class="req">*</span></label>
+            <input type="email" id="email" name="email" data-label="البريد الإلكتروني للعمل" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="company_name">الشركة (اختياري)</label>
+            <input type="text" id="company_name" name="company_name" data-label="الشركة (اختياري)" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="country">دولتك <span class="req">*</span></label>
+            <input type="text" id="country" name="country" data-label="دولتك" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field full">
+            <label for="additional_notes">ملاحظات إضافية</label>
+            <textarea id="additional_notes" name="additional_notes" data-label="ملاحظات إضافية" ></textarea>
+            
+            <span class="field-error"></span>
+          </div>
+            </div>
+          </fieldset>
+            <div class="form-nav">
+              <button type="button" class="btn btn-outline btn-step-back" hidden>السابق</button>
+              <button type="button" class="btn btn-dark btn-step-next">التالي</button>
+            </div>
+            <div class="form-actions" hidden>
+              <button class="btn btn-primary" type="submit">إرسال طلب عرض السعر</button>
+            </div>
+          </form>
+          <div class="form-success" role="status">
+            <p class="success-title">شكرًا — اجتاز استفسارك التحقق بنجاح.</p>
+            <p>رقم المتابعة المحلي: <strong class="success-ref"></strong></p>
+            <div class="followup-actions">
+              <a class="btn btn-green" data-followup="whatsapp" href="#" target="_blank" rel="noopener">متابعة عبر واتساب</a>
+              <a class="btn btn-dark" data-followup="email" href="#">متابعة عبر البريد</a>
+            </div>
+            <p class="hint">احفظ هذا الرقم — فهو يعرّف استفسارك عند المتابعة. في هذه النسخة التجريبية يُحفظ الإرسال في هذا المتصفح فقط ولا يرسله الموقع إلى أي جهة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="identity-strip">
+    <div class="container">نسخة تطوير — غير منشورة. GLOBAL TRADE BRIDGE اسم مشروع وعلامة قيد التطوير، وليس كيانًا قانونيًا.</div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img class="brand-logo" src="../assets/img/logo.svg" alt="">
+            <span class="brand-name">GLOBAL TRADE <span>BRIDGE</span></span>
+          </div>
+          <p class="footer-note">مشروع وساطة تجارية مستقل يديره فرد، يربط المشترين العالميين بمصنّعين موثوقين. نربط الأسواق العالمية. نبني فرص التجارة.</p>
+        </div>
+        <div>
+          <h4>المشروع</h4>
+          <ul><li><a href="index.html">الرئيسية</a></li><li><a href="how-it-works.html">كيف نعمل</a></li><li><a href="privacy.html">سياسة الخصوصية (مسودة)</a></li></ul>
+        </div>
+        <div>
+          <h4>للشركات</h4>
+          <ul><li><a href="manufacturers.html">للمصنّعين والموردين</a></li><li><a href="buyers.html">للمستوردين والمشترين</a></li><li><a href="partnership.html">استفسار شراكة</a></li></ul>
+        </div>
+        <div>
+          <h4>نماذج الاستفسار</h4>
+          <ul><li><a href="rfq.html">طلب عرض سعر</a></li><li><a href="supply-request.html">طلب توريد</a></li><li><a href="contact.html">اتصل بنا</a></li></ul>
+        </div>
+        <div>
+          <h4>تواصل</h4>
+          <ul><li><a data-contact="email" href="#">Email</a></li><li><a data-contact="phone" href="#">Phone</a></li><li><a data-contact="whatsapp" href="#">WhatsApp</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> GLOBAL TRADE BRIDGE — مشروع تجاري قيد التطوير. ليس شركة مسجّلة.</span>
+        <span>نسخة تجريبية: تُحفظ بيانات النماذج محليًا فقط.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site-config.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
