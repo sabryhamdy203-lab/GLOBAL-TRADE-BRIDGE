@@ -1,0 +1,13 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local tooling output (rebuild with: python3 tools/build.py)
+__pycache__/
+*.pyc
+
+# Local notes / scratch — never commit real contact details or submissions
+local-notes.txt
+gtb_submissions*.json

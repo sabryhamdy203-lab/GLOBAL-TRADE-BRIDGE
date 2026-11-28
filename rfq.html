@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request for Quotation (RFQ) — GLOBAL TRADE BRIDGE</title>
+  <meta name="description" content="Submit a structured Request for Quotation with product specifications, quantities, origin and destination details, and preferred Incoterms.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="GLOBAL TRADE BRIDGE home">
+        <img class="brand-logo" src="assets/img/logo.svg" alt="">
+        <span class="brand-name">GLOBAL TRADE <span>BRIDGE</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="manufacturers.html">Manufacturers</a></li>
+          <li><a href="buyers.html">Buyers</a></li>
+          <li><a href="rfq.html" aria-current="page">RFQ</a></li>
+          <li><a href="supply-request.html">Supply Request</a></li>
+          <li><a href="partnership.html">Partnership</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="nav-lang" href="ar/rfq.html" hreflang="ar">العربية</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; RFQ</p>
+        <h1>Request for Quotation</h1>
+        <p>Document your product requirements so suitable manufacturers can be researched and quotations compared.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>RFQ Form</h2>
+          <p>The more complete the details, the more accurate the research and quotation comparison. Fields marked * are required.</p>
+        </div>
+        <div class="form-card">
+          <div class="dev-notice"><strong>Development preview:</strong> this form validates your input and stores the submission <strong>only in this browser</strong> (localStorage). Nothing is transmitted to any server or external service. Email delivery requires future configuration by the owner.</div>
+          <form data-gtb-form="rfq" data-wizard novalidate>
+          <ol class="step-progress">
+            <li data-step-nav="0"><span class="step-num">1</span> Product &amp; quantity</li>
+            <li data-step-nav="1"><span class="step-num">2</span> Specifications &amp; delivery</li>
+            <li data-step-nav="2"><span class="step-num">3</span> Your details</li>
+          </ol>
+          <fieldset class="form-step current" data-step="0">
+            <legend class="step-title">Product &amp; quantity</legend>
+            <div class="form-grid">
+          <div class="form-field full">
+            <label for="product_name">Product name <span class="req">*</span></label>
+            <input type="text" id="product_name" name="product_name" data-label="Product name" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="product_category">Product category</label>
+            <select id="product_category" name="product_category" data-label="Product category" ><option value="">— Select —</option><option value="Cooling &amp; air treatment products">Cooling & air treatment products</option><option value="Consumer electronics">Consumer electronics</option><option value="Home appliances">Home appliances</option><option value="Building materials">Building materials</option><option value="Food &amp; packaged goods">Food & packaged goods</option><option value="Textiles &amp; apparel">Textiles & apparel</option><option value="Industrial equipment &amp; parts">Industrial equipment & parts</option><option value="Other">Other</option></select>
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="required_quantity">Required quantity <span class="req">*</span></label>
+            <div class="qty-stepper"><button type="button" class="qty-btn" data-qty="-1" aria-label="Decrease quantity">&minus;</button><input type="number" id="required_quantity" name="required_quantity" data-label="Required quantity" required min="0" inputmode="decimal" data-stepper="1"><button type="button" class="qty-btn" data-qty="1" aria-label="Increase quantity">+</button></div>
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="unit_of_measurement">Unit of measurement <span class="req">*</span></label>
+            <select id="unit_of_measurement" name="unit_of_measurement" data-label="Unit of measurement" required ><option value="">— Select —</option><option value="Pieces">Pieces</option><option value="Units">Units</option><option value="Boxes">Boxes</option><option value="Cartons">Cartons</option><option value="Kilograms">Kilograms</option><option value="Metric tons">Metric tons</option><option value="Liters">Liters</option><option value="Cubic meters">Cubic meters</option><option value="Containers (20ft)">Containers (20ft)</option><option value="Containers (40ft)">Containers (40ft)</option><option value="Other">Other</option></select>
+            
+            <span class="field-error"></span>
+          </div>
+            </div>
+          </fieldset>
+          <fieldset class="form-step" data-step="1" hidden>
+            <legend class="step-title">Specifications &amp; delivery</legend>
+            <div class="form-grid">
+          <div class="form-field full">
+            <label for="specifications">Specifications <span class="req">*</span></label>
+            <textarea id="specifications" name="specifications" data-label="Specifications" required ></textarea>
+            <span class="hint">Dimensions, materials, standards, packaging, etc.</span>
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="hs_code">HS code (if known)</label>
+            <input type="text" id="hs_code" name="hs_code" data-label="HS code (if known)" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="preferred_origin">Preferred country of origin</label>
+            <input type="text" id="preferred_origin" name="preferred_origin" data-label="Preferred country of origin" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="destination_country">Destination country <span class="req">*</span></label>
+            <input type="text" id="destination_country" name="destination_country" data-label="Destination country" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="destination_port">Destination port</label>
+            <input type="text" id="destination_port" name="destination_port" data-label="Destination port" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="incoterm">Preferred Incoterm <span class="req">*</span></label>
+            <select id="incoterm" name="incoterm" data-label="Preferred Incoterm" required ><option value="">— Select —</option><option value="EXW">EXW</option><option value="FCA">FCA</option><option value="FAS">FAS</option><option value="FOB">FOB</option><option value="CFR">CFR</option><option value="CIF">CIF</option><option value="CPT">CPT</option><option value="CIP">CIP</option><option value="DAP">DAP</option><option value="DPU">DPU</option><option value="DDP">DDP</option><option value="Not sure — advise me">Not sure — advise me</option></select>
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="certifications">Required certifications</label>
+            <input type="text" id="certifications" name="certifications" data-label="Required certifications" >
+            <span class="hint">e.g. CE, RoHS, FDA, ISO</span>
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="delivery_date">Expected delivery date</label>
+            <input type="date" id="delivery_date" name="delivery_date" data-label="Expected delivery date" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field full">
+            <label for="attachment">File attachment</label>
+            <input type="file" id="attachment" name="attachment" data-label="File attachment" accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png">
+            <span class="hint">Optional. Max 10 MB. Allowed: pdf, doc, docx, xls, xlsx, jpg, png. In this dev version the file is NOT uploaded — only its name and size are noted locally.</span>
+            <span class="field-error"></span>
+          </div>
+            </div>
+          </fieldset>
+          <fieldset class="form-step" data-step="2" hidden>
+            <legend class="step-title">Your details</legend>
+            <div class="form-grid">
+          <div class="form-field">
+            <label for="contact_name">Your name <span class="req">*</span></label>
+            <input type="text" id="contact_name" name="contact_name" data-label="Your name" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Business email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" data-label="Business email" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="company_name">Company (optional)</label>
+            <input type="text" id="company_name" name="company_name" data-label="Company (optional)" >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="country">Your country <span class="req">*</span></label>
+            <input type="text" id="country" name="country" data-label="Your country" required >
+            
+            <span class="field-error"></span>
+          </div>
+          <div class="form-field full">
+            <label for="additional_notes">Additional notes</label>
+            <textarea id="additional_notes" name="additional_notes" data-label="Additional notes" ></textarea>
+            
+            <span class="field-error"></span>
+          </div>
+            </div>
+          </fieldset>
+            <div class="form-nav">
+              <button type="button" class="btn btn-outline btn-step-back" hidden>Back</button>
+              <button type="button" class="btn btn-dark btn-step-next">Next</button>
+            </div>
+            <div class="form-actions" hidden>
+              <button class="btn btn-primary" type="submit">Submit RFQ</button>
+            </div>
+          </form>
+          <div class="form-success" role="status">
+            <p class="success-title">Thank you — your inquiry passed validation.</p>
+            <p>Your local tracking reference: <strong class="success-ref"></strong></p>
+            <div class="followup-actions">
+              <a class="btn btn-green" data-followup="whatsapp" href="#" target="_blank" rel="noopener">Follow up via WhatsApp</a>
+              <a class="btn btn-dark" data-followup="email" href="#">Follow up via Email</a>
+            </div>
+            <p class="hint">Save this reference — it identifies this inquiry when you follow up. In this development version the submission is stored in this browser only and was not sent anywhere by the site itself.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="identity-strip">
+    <div class="container">Development version — not published. GLOBAL TRADE BRIDGE is a project name and developing brand, not a legal entity.</div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img class="brand-logo" src="assets/img/logo.svg" alt="">
+            <span class="brand-name">GLOBAL TRADE <span>BRIDGE</span></span>
+          </div>
+          <p class="footer-note">An independent, individual-run trade brokerage project connecting global buyers with reliable manufacturers. Connecting Global Markets. Building Trade Opportunities.</p>
+        </div>
+        <div>
+          <h4>The Project</h4>
+          <ul><li><a href="index.html">Home</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="privacy.html">Privacy Policy (Draft)</a></li></ul>
+        </div>
+        <div>
+          <h4>For Businesses</h4>
+          <ul><li><a href="manufacturers.html">For Manufacturers & Suppliers</a></li><li><a href="buyers.html">For Importers & Buyers</a></li><li><a href="partnership.html">Partnership Inquiry</a></li></ul>
+        </div>
+        <div>
+          <h4>Inquiry Forms</h4>
+          <ul><li><a href="rfq.html">Request for Quotation</a></li><li><a href="supply-request.html">Supply Request</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul><li><a data-contact="email" href="#">Email</a></li><li><a data-contact="phone" href="#">Phone</a></li><li><a data-contact="whatsapp" href="#">WhatsApp</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> GLOBAL TRADE BRIDGE — a developing trade project. Not a registered company.</span>
+        <span>Development preview: forms store data locally only.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
